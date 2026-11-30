@@ -79,7 +79,7 @@ window.SITE = {
      current：目前累積的腳點數，之後請從現場統計更新這個數字 */
   energy: {
     heading: "腳點能量解鎖計畫",
-    current: 28564,
+    current: 60948,
     target: 100000,
     unit: "腳點",
     note: "全活動每累計達 1,500 腳點，TANITA 即捐贈 1 台 BC-775 體組成計至財團法人老五老基金會。"
@@ -173,8 +173,8 @@ window.SITE = {
       goal: "",
       done: false, photos: 0 },
     { id: "event-05", start: "2026-12-05", end: "2026-12-06", chapter: "第五章", name: "雪之國：腳石頭布 COMBO 戰！", short: "雪之國",
-      event: "新店裕隆城 168 幸福市集",
-      date: "2026.12.05 – 12.06", place: "新店裕隆城百貨遮雨廊道", address: "新北市新店區中興路三段 70 號",
+      event: "美麗華百樂園廣場 168 幸福市集",
+      date: "2026.12.05 – 12.06", place: "美麗華百樂園廣場", address: "台北市中山區敬業三路 20 號",
       summary: "活動結束後，請在這裡寫下這一站的實際內容與成果。",
       goal: "",
       done: false, photos: 0 },
