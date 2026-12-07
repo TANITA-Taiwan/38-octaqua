@@ -171,7 +171,7 @@ window.SITE = {
       date: "2026.11.27 – 11.29", place: "花博公園環形廣場", address: "臺北市中山區玉門街 1 號",
       summary: "量測腳點後依分數判定遊戲段位，挑戰雙腳動態反應力小遊戲，通關就把被封印的腳點能量傳回健康之樹。",
       goal: "",
-      done: false, photos: 0 },
+      done: true, photos: 9 },
     { id: "event-05", start: "2026-12-05", end: "2026-12-06", chapter: "第五章", name: "雪之國：腳石頭布 COMBO 戰！", short: "雪之國",
       event: "美麗華百樂園廣場 168 幸福市集",
       date: "2026.12.05 – 12.06", place: "美麗華百樂園廣場", address: "台北市中山區敬業三路 20 號",
